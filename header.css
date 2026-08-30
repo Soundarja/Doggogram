@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 .header{
     display: flex;
     flex-direction: row;
@@ -117,4 +118,125 @@
     padding-right: 8px;
     top: 3px;
     right: 3px;
+=======
+.header{
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 50px;
+    align-items: center;
+    position: fixed;
+    background-color: white;
+    width: 100%;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 70px;
+    border-bottom-color: rgb(226, 222, 222);
+    border-bottom-style: solid;
+    border-bottom-width: 2px;
+}
+
+.left{
+    width: 500px;
+    display: flex;
+    align-items: center;
+    margin-left: 10px;
+}
+.middle{
+    max-width: 400px;
+    margin-left: 50px;
+    margin-right: 50px;
+    display: flex;
+}
+
+.right{
+    justify-content: space-between;
+    width: 300px;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.menu{
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+}
+
+.logo{
+    width: 55px;
+    height: 55px;
+    border-radius: 50px;
+
+}
+
+.social{
+    font-style: italic;
+    font-family: cursive;
+    margin-left: -7px;
+    font-size: 20px;
+}
+
+.searchbar{
+    font-family: 'Times New Roman', Times, serif;
+    padding-left: 5px;
+    flex: 1;
+    height: 40px;
+    width: 250px;
+    font-size: 20px;
+}
+
+.searchicon{
+    height: 30px;
+    width: 40px;
+    border: none;
+    padding-top: 5px;
+}
+
+.voicemail{
+    height: 30px;
+    padding-top: 5px;
+    width: 40px;
+}
+
+.message{
+    width: 35px;
+    height: 35px;
+}
+
+.bell{
+    width: 50px;
+    height: 50px;
+}
+
+.video{
+    width: 40px;
+    height: 40px;
+}
+
+.myprofile{
+    height: 35px;
+    width: 35px;
+    border-radius: 50px;
+    border: solid;
+    border-color: black;
+}
+
+.noti-count{
+    position: relative;
+}
+
+.count{
+    position: absolute;
+    background-color: red;
+    color: white;
+    font-size: 10px;
+    border-radius: 10px;
+    padding-bottom: 3px;
+    padding-top: 5px;
+    padding-left: 8px;
+    padding-right: 8px;
+    top: 3px;
+    right: 3px;
+>>>>>>> f389b30d81e188d104039f64ead3c488178cb883
 }
