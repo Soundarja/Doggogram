@@ -1,0 +1,31 @@
+.side{
+    position: fixed;
+    background-color: white;
+    width: 90px;
+    left: 0;
+    top: 75px;
+    bottom: 0;
+}
+
+.sidebar{
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.sidebar img{
+    height: 50px;
+    width: 40px;
+}
+
+.sidebar div{
+    font-family:'Gill Sans', 'Gill Sans MT', 'Trebuchet MS', sans-serif;
+    margin-top: 7px;
+}
+
+.sidebar:hover{
+    background-color: rgb(227, 225, 225);
+    cursor: pointer;
+}
